@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Klevent</string>
+    <string name="app_subtitle">Voice Mobile AI</string>
+    <string name="tile_label">Klevent</string>
+    <string name="accessibility_service_label">Klevent Screen Control</string>
+    <string name="accessibility_service_description">Allows Klevent to complete voice-requested tasks on your screen such as tapping buttons, scrolling, typing text, navigating back/home, and taking screenshots.</string>
+    <string name="hint_command">Tell Klevent a command or multi-step task...</string>
+    <string name="status_ready">Tap the orb to speak or give a task</string>
+    <string name="status_listening">Listening… speak your command</string>
+    <string name="status_thinking">Planning task steps…</string>
+    <string name="status_running">Completing task…</string>
+</resources>
